@@ -1,0 +1,5 @@
+{
+  "name": "VectorShift Pipeline Builder",
+  "description": "A visual tool to create and manage data pipelines with various nodes. This interactive UI allows users to build, connect, and validate Directed Acyclic Graphs (DAGs) for complex workflows.",
+  "requestFramePermissions": []
+}
